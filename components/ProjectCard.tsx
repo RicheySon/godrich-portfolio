@@ -27,6 +27,9 @@ export function ProjectCard({ project }: { project: Project }) {
             ) : null}
           </div>
           <h3 className="t-h3 mt-3 mb-2.5">{project.title}</h3>
+          {project.subtitle ? (
+            <p className="t-meta mb-2 text-gold-text">{project.subtitle}</p>
+          ) : null}
           {project.oneLiner ? (
             <p className="t-body-sm text-ink-soft">{project.oneLiner}</p>
           ) : null}

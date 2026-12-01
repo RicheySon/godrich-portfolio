@@ -17,13 +17,6 @@ These markers were in content.json and were omitted from the production site rat
 - projects.sencheq.links.demo: missing
 - projects.sencheq.cctpNote: [confirm whether to mention testnet CCTP claims to Base and Solana]
 - projects.proof.role: [role / team to confirm]
-- projects.momo-history-passport.network: [network to confirm]
-- projects.momo-history-passport.role (placeholder suffix stripped): Team project with EthAppsGuild, betechconnected and Henry Sam Marfo [confirm Godrich's role]
-- projects.momo-history-passport.pitch: [one-line description to confirm]
-- projects.momo-history-passport.stack[0]: [stack to confirm]
-- projects.momo-history-passport.links.live: missing
-- projects.momo-history-passport.links.repo: missing
-- projects.momo-history-passport.links.demo: missing
-- projects.momo-history-passport.image: null
 - results[1].detail (KoboPot): [confirm wording]
 - results[5].detail (Bazaar): [official cohort listing to confirm]
+- ROOT product screenshot: none supplied; card uses the Team Titan presentation photo from the 6 Aug 2026 post

@@ -103,7 +103,7 @@
       "num": "05",
       "title": "Let's build something",
       "accent": "useful.",
-      "sub": "Social links only. Find me on any of these."
+      "sub": "Reach me directly or on any of these."
     }
   },
   "projects": [
@@ -149,6 +149,48 @@
         }
       ],
       "public": true
+    },
+    {
+      "slug": "root",
+      "name": "ROOT",
+      "date": "Aug 2026",
+      "network": {
+        "label": "Ethereum Sepolia",
+        "kind": "test"
+      },
+      "image": "/root/presentation.webp",
+      "pitch": "ROOT turns Ghanaian micro and small business mobile money history into a portable, user-held, verifiable financial identity. Owners share selected records with lenders month by month without exposing their whole history.",
+      "role": "Team Titan, with Henry Sam Marfo, mawutor_afoh and ampahnathaniel",
+      "stack": [
+        "TanStack Start",
+        "React",
+        "Tailwind CSS",
+        "Hardhat",
+        "EAS"
+      ],
+      "results": [
+        {
+          "kind": "win",
+          "label": "1st Prize, Ethereum Applications Guild (with betechconnected), Aug 2026",
+          "proof": {
+            "source": "@EthAppsGuild",
+            "url": "https://x.com/EthAppsGuild/status/2085565724870021627"
+          }
+        }
+      ],
+      "links": {
+        "live": "https://root-your-financial-passport.vercel.app/",
+        "repo": "https://github.com/henrysammarfo/root-your-financial-passport",
+        "demo": null
+      },
+      "extraProof": [
+        {
+          "label": "Team post",
+          "url": "https://x.com/RoyaleAlaka/status/2085475336578286058"
+        }
+      ],
+      "public": true,
+      "subtitle": "Your financial passport"
     },
     {
       "slug": "agentos-web3",
@@ -404,37 +446,6 @@
         "demo": "https://x.com/RoyaleAlaka/status/2104332694331314504"
       },
       "public": true
-    },
-    {
-      "slug": "momo-history-passport",
-      "name": "MoMo history passport",
-      "date": "Aug 2026",
-      "network": {
-        "label": "[network to confirm]",
-        "kind": "placeholder"
-      },
-      "image": null,
-      "pitch": "[one-line description to confirm]",
-      "role": "Team project with EthAppsGuild, betechconnected and Henry Sam Marfo [confirm Godrich's role]",
-      "stack": [
-        "[stack to confirm]"
-      ],
-      "results": [
-        {
-          "kind": "programme",
-          "label": "Team project · 6 Aug 2026",
-          "proof": {
-            "source": "@RoyaleAlaka",
-            "url": "https://x.com/RoyaleAlaka/status/2085475336578286058"
-          }
-        }
-      ],
-      "links": {
-        "live": null,
-        "repo": null,
-        "demo": null
-      },
-      "public": true
     }
   ],
   "also": "Also: TapNGo Pay (team owner, ETHAccra 2025), Suitter (team member, Sui, Nov 2025).",
@@ -448,6 +459,17 @@
       "proof": {
         "source": "@dev3pack_GH · 30 Nov 2026",
         "url": "https://x.com/dev3pack_GH/status/2127257515494723808"
+      }
+    },
+    {
+      "date": "Aug 2026",
+      "kind": "win",
+      "project": "ROOT",
+      "result": "1st Prize, Ethereum Applications Guild (with betechconnected), Aug 2026",
+      "detail": "Team Titan: Henry Sam Marfo, mawutor_afoh, Royale Alaka and ampahnathaniel.",
+      "proof": {
+        "source": "@EthAppsGuild · 7 Aug 2026",
+        "url": "https://x.com/EthAppsGuild/status/2085565724870021627"
       }
     },
     {
@@ -470,17 +492,6 @@
       "project": "OPAL",
       "result": "Built for Zurich x MAS Global FinTech Hackcelerator 2026",
       "detail": "Programme entry, not a placement."
-    },
-    {
-      "date": "Aug 2026",
-      "kind": "programme",
-      "project": "MoMo history passport",
-      "result": "Team project",
-      "detail": "With EthAppsGuild, betechconnected and Henry Sam Marfo. No placement claimed.",
-      "proof": {
-        "source": "@RoyaleAlaka · 6 Aug 2026",
-        "url": "https://x.com/RoyaleAlaka/status/2085475336578286058"
-      }
     },
     {
       "date": "Feb 2026",
@@ -550,6 +561,30 @@
       "text": "Community meetup on the ATU campus.",
       "upcoming": false,
       "links": []
+    },
+    {
+      "date": "2026-08-07",
+      "dateLabel": "7 Aug 2026",
+      "org": "Ethereum Applications Guild",
+      "role": "1st Prize",
+      "title": "ROOT 1st Prize, EthAppsGuild x SBIncubator",
+      "venue": "SBIncubator, Accra",
+      "text": "ROOT won 1st Prize at the EAG Global Buildathon Ghana, with betechconnected. Team Titan: Henry Sam Marfo, mawutor_afoh, Royale Alaka and ampahnathaniel.",
+      "upcoming": false,
+      "links": [
+        {
+          "label": "Prize post",
+          "url": "https://x.com/EthAppsGuild/status/2085565724870021627"
+        },
+        {
+          "label": "Team post",
+          "url": "https://x.com/RoyaleAlaka/status/2085475336578286058"
+        },
+        {
+          "label": "Demo",
+          "url": "https://root-your-financial-passport.vercel.app/"
+        }
+      ]
     },
     {
       "date": "2026-12-12",
@@ -660,5 +695,17 @@
     "dorahacks",
     "luma",
     "opal"
+  ],
+  "contactDirect": [
+    {
+      "label": "Email",
+      "handle": "Royalealaka@gmail.com",
+      "href": "mailto:Royalealaka@gmail.com"
+    },
+    {
+      "label": "Phone",
+      "handle": "+233 59 702 4634",
+      "href": "tel:+233597024634"
+    }
   ]
 }

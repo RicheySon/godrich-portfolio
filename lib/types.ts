@@ -14,6 +14,7 @@ export type ProjectResult = {
 export type Project = {
   slug: string;
   title: string;
+  subtitle?: string;
   date: string;
   network?: string;
   networkKind?: "test" | "neutral";

@@ -120,9 +120,27 @@ export function HomePage() {
                   <em className="italic text-gold-on-dark">useful.</em>
                 </h2>
                 <p className="mt-3 text-[15px] text-muted-on-dark">
-                  Social links only. Find me on any of these.
+                  {site.sections.contact.sub}
                 </p>
-                <div className="mt-7 grid grid-cols-1 gap-x-9 md:grid-cols-2">
+                {site.contactDirect?.length ? (
+                  <div className="mt-7 grid grid-cols-1 gap-x-9 md:grid-cols-2">
+                    {site.contactDirect.map((l) => (
+                      <a
+                        key={l.href}
+                        href={l.href}
+                        className="flex items-baseline justify-between border-b border-[rgba(245,238,226,0.15)] py-4"
+                      >
+                        <b className="font-display text-[22px] font-medium text-bg">
+                          {l.label}
+                        </b>
+                        <small className="text-[13.5px] text-[#A79A8B]">
+                          {l.handle}
+                        </small>
+                      </a>
+                    ))}
+                  </div>
+                ) : null}
+                <div className="mt-0 grid grid-cols-1 gap-x-9 md:grid-cols-2">
                   {socials.map((l) => (
                     <a
                       key={l.href}
