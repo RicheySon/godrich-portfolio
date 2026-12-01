@@ -68,8 +68,8 @@
       }
     ],
     "monogram": "GM",
-    "portrait": null,
-    "portraitNote": "null = GM monogram in the arch frame. Set to an image path (4:5, at least 528x660) if Godrich supplies a photo later.",
+    "portrait": "/portrait.webp",
+    "portraitNote": "4:5 crop of Godrich speaking at a community meetup, at least 528x660. Replaces the GM monogram in the arch frame.",
     "socials": [
       "github",
       "x",

@@ -10,7 +10,7 @@ Next.js App Router, TypeScript and Tailwind CSS (Direction C, Kente Line). Copy 
 
 ## Portrait
 
-The hero uses a GM monogram until a photo is added. To swap it, place a 4:5 image at `public/portrait.jpg` and rebuild. No other code change is required.
+The hero arch frame shows a 4:5 portrait (`public/portrait.webp`, with a JPG fallback at `public/portrait.jpg`). The path is set in `content/content.json` as `hero.portrait`. To revert to the GM monogram, set that field to `null` and rebuild.
 
 ## Develop
 

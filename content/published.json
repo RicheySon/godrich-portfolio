@@ -90,7 +90,9 @@
         "accent": "useful.",
         "sub": "Social links only. Find me on any of these."
       }
-    }
+    },
+    "portrait": "/portrait.webp",
+    "portraitAlt": "Godrich Armah speaking at a community meetup"
   },
   "projects": [
     {

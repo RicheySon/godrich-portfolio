@@ -1,8 +1,9 @@
-import { hasPortrait } from "@/lib/portrait";
 import { site } from "@/content/site";
 
+const PORTRAIT_ALT = "Godrich Armah speaking at a community meetup";
+
 export function Portrait({ className = "" }: { className?: string }) {
-  const photo = hasPortrait();
+  const photo = "portrait" in site ? site.portrait : undefined;
   return (
     <div
       className={`arch-frame ${className}`.trim()}
@@ -13,9 +14,11 @@ export function Portrait({ className = "" }: { className?: string }) {
       {photo ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src="/portrait.jpg"
-          alt={`Portrait of ${site.name}`}
+          src={photo}
+          alt={("portraitAlt" in site && site.portraitAlt) || PORTRAIT_ALT}
           className="arch-photo"
+          width={132}
+          height={165}
         />
       ) : (
         <span className="arch-mono" aria-hidden="true">
