@@ -23,7 +23,7 @@ export function HomePage() {
             <div>
               <p className="t-eyebrow text-forest">{site.location}</p>
               <p className="text-[13px] font-medium text-muted">
-                {site.aka} · {site.github}
+                {site.aka}
               </p>
             </div>
           </div>
@@ -63,6 +63,9 @@ export function HomePage() {
             {projects.map((p) => (
               <ProjectCard key={p.slug} project={p} />
             ))}
+            {site.also ? (
+              <p className="t-body-sm mt-6 text-muted">{site.also}</p>
+            ) : null}
           </section>
 
           <section id="results" className="section" aria-labelledby="results-heading">
@@ -140,7 +143,7 @@ export function HomePage() {
               </div>
             </div>
             <footer className="mt-7 text-[13px] text-muted">
-              © 2026 {site.name} · {site.location}
+              {site.footer}
             </footer>
           </section>
         </main>

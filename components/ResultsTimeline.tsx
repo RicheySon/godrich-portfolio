@@ -23,7 +23,9 @@ export function ResultsTimeline({ items }: { items: TimelineItem[] }) {
           <h3 className={`t-h4 mt-0.5 ${item.kind === "win" ? "text-forest" : ""}`}>
             {item.title}: {item.result}
           </h3>
-          <p className="t-body-sm text-ink-soft">{item.summary}</p>
+          {item.summary ? (
+            <p className="t-body-sm text-ink-soft">{item.summary}</p>
+          ) : null}
           {item.proofHref ? (
             <a
               href={item.proofHref}

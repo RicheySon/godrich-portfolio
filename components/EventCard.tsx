@@ -1,6 +1,13 @@
 import type { EventItem } from "@/lib/types";
 
 export function EventCard({ event }: { event: EventItem }) {
+  const links =
+    event.links && event.links.length
+      ? event.links
+      : event.href
+        ? [{ label: event.linkLabel ?? "Link", href: event.href }]
+        : [];
+
   return (
     <article className="ev reveal">
       <div className="cal" aria-hidden="true">
@@ -22,15 +29,20 @@ export function EventCard({ event }: { event: EventItem }) {
         </h3>
         <div className="t-meta text-muted">{event.where}</div>
         <p className="t-body-sm mt-1 text-ink-soft">{event.summary}</p>
-        {event.href ? (
-          <a
-            href={event.href}
-            target="_blank"
-            rel="noreferrer"
-            className="mt-1.5 inline-block text-[12.5px] font-semibold text-clay"
-          >
-            {event.linkLabel ?? "Link"} ↗
-          </a>
+        {links.length ? (
+          <div className="mt-1.5 flex flex-wrap gap-x-3.5 gap-y-1">
+            {links.map((l) => (
+              <a
+                key={l.href + l.label}
+                href={l.href}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-block text-[12.5px] font-semibold text-clay"
+              >
+                {l.label} ↗
+              </a>
+            ))}
+          </div>
         ) : null}
         {event.photos?.length ? (
           <ul className="event-photos mt-4">

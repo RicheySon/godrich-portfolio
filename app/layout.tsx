@@ -41,7 +41,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: site.name,
-  alternateName: [site.aka, site.github],
+  alternateName: ["Royale Alaka", "RicheySon"],
   url: site.url,
   jobTitle: "Backend, web and blockchain developer",
   address: {

@@ -1,0 +1,675 @@
+{
+  "site": {
+    "name": "Godrich Armah",
+    "givenName": "Godrich",
+    "familyName": "Armah",
+    "aka": "Royale Alaka · RicheySon",
+    "location": "Accra, Ghana",
+    "monogram": "GM",
+    "role": "Backend, web and blockchain developer in Accra. Co-founder, OPAL. Sui DevRel and event host.",
+    "supporting": "I build consumer-focused blockchain products and help run developer and privacy education in Accra. Level 400 BTech Cyber Security student at Accra Technical University.",
+    "url": "https://godrich-armah.vercel.app",
+    "title": "Godrich Armah (Royale Alaka) | Backend, web and blockchain developer",
+    "description": "Backend, web and blockchain developer in Accra. Co-founder, OPAL. Sui DevRel and event host. Consumer blockchain products and privacy education.",
+    "footer": "© 2026 Godrich Armah · Accra, Ghana",
+    "also": "Also: TapNGo Pay (team owner, ETHAccra 2025), Suitter (team member, Sui, Nov 2025).",
+    "nav": [
+      {
+        "id": "work",
+        "label": "Selected work"
+      },
+      {
+        "id": "results",
+        "label": "Results"
+      },
+      {
+        "id": "community",
+        "label": "Community"
+      },
+      {
+        "id": "about",
+        "label": "About"
+      },
+      {
+        "id": "contact",
+        "label": "Contact"
+      }
+    ],
+    "about": [
+      "I am Godrich Armah, also known as Royale Alaka (RicheySon on GitHub). I build consumer-focused products across Solana, Stellar, Bitcoin Cash, Sui and related ecosystems, mostly for Ghanaian and African users.",
+      "Co-founder, OPAL: a risk-intelligence product for Southeast Asian SMEs, built with founder Henry Sam Marfo. I have been a Sui DevRel (richeyson on Sui) since January 2025, and I host developer and privacy education events in Accra, including Privacy Meets Payments with Zcash Ghana and a Binance community meetup at Accra Technical University.",
+      "I am a Level 400 BTech Cyber Security student at Accra Technical University. My final-year project, Guardian AI, is the design of an AI-based detection and reporting system for online blackmail and sextortion among young adults. It is in progress; no results are claimed."
+    ],
+    "stack": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Node.js",
+      "Rust",
+      "Sui Move",
+      "Stellar Soroban",
+      "CashScript",
+      "CashTokens",
+      "Tailwind CSS",
+      "Zustand",
+      "IPFS",
+      "Pinata",
+      "Vercel"
+    ],
+    "practices": [
+      "REST API design and security",
+      "Authentication",
+      "Databases",
+      "Testing",
+      "Technical documentation",
+      "Secure software development"
+    ],
+    "sections": {
+      "work": {
+        "num": "01",
+        "title": "Selected",
+        "accent": "work"
+      },
+      "results": {
+        "num": "02",
+        "title": "Results",
+        "accent": "timeline"
+      },
+      "community": {
+        "num": "03",
+        "title": "Community"
+      },
+      "about": {
+        "num": "04",
+        "title": "About"
+      },
+      "contact": {
+        "num": "05",
+        "title": "Let's build something",
+        "accent": "useful.",
+        "sub": "Social links only. Find me on any of these."
+      }
+    }
+  },
+  "projects": [
+    {
+      "slug": "solgo",
+      "title": "SOLGO",
+      "date": "Nov 2026",
+      "network": "Solana Devnet",
+      "networkKind": "test",
+      "oneLiner": "Pocket price-call game on a retro handheld-style interface. Call SOL/USD up or down; Pyth settles the result on Solana devnet. Play money only.",
+      "role": "Built with dcablorh",
+      "stack": [
+        "Solana",
+        "Pyth",
+        "Devnet"
+      ],
+      "thumb": "/projects/solgo.jpg",
+      "thumbAlt": "Screenshot of SOLGO",
+      "results": [
+        {
+          "kind": "win",
+          "title": "2nd Ghana · Dev3pack accelerator",
+          "proofHref": "https://x.com/dev3pack_GH/status/2127257515494723808",
+          "proofLabel": "@dev3pack_GH"
+        }
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "href": "https://solgo-web.vercel.app"
+        },
+        {
+          "label": "Repo",
+          "href": "https://github.com/dcablorh/solgo"
+        },
+        {
+          "label": "Demo",
+          "href": "https://www.youtube.com/watch?v=e9lHZBZPu_4"
+        },
+        {
+          "label": "Team post",
+          "href": "https://x.com/RoyaleAlaka/status/2127104751682703422"
+        },
+        {
+          "label": "Ship thread",
+          "href": "https://x.com/RoyaleAlaka/status/2126950523630649776"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "agentos-web3",
+      "title": "AgentOS-Web3",
+      "date": "Dec 2025",
+      "oneLiner": "Autonomous Web3 AI agent with persistent memory, smart-contract interaction and x402 micropayments. Built at Quack AI Autumn Camp.",
+      "role": "Built with Henry Sam Marfo",
+      "stack": [
+        "AI agents",
+        "x402",
+        "Smart contracts"
+      ],
+      "thumb": "/projects/agentos-web3.jpg",
+      "thumbAlt": "Screenshot of AgentOS-Web3",
+      "results": [
+        {
+          "kind": "win",
+          "title": "ChainGPT 3rd · $3,000",
+          "proofHref": "https://x.com/QuackAI_AI/status/2003473239708967178",
+          "proofLabel": "Quack AI"
+        },
+        {
+          "kind": "win",
+          "title": "Unibase · 500 USDT",
+          "proofHref": "https://x.com/QuackAI_AI/status/2003473242418462876",
+          "proofLabel": "Quack AI"
+        }
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "href": "https://agent-os-web3.vercel.app"
+        },
+        {
+          "label": "Repo",
+          "href": "https://github.com/RicheySon/AgentOS-web3"
+        },
+        {
+          "label": "DoraHacks buidl",
+          "href": "https://dorahacks.io/build/37506"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "opal",
+      "title": "OPAL",
+      "date": "2026",
+      "network": "Web app",
+      "networkKind": "neutral",
+      "oneLiner": "Risk intelligence for Southeast Asian SMEs. A 12-question business check returns a 0 to 100 score and coverage gaps quantified in SGD. It does not sell insurance or bind cover.",
+      "role": "Co-founder, OPAL · founder Henry Sam Marfo",
+      "stack": [
+        "Risk scoring",
+        "SME insurance gaps"
+      ],
+      "thumb": "/projects/opal.jpg",
+      "thumbAlt": "Screenshot of OPAL",
+      "results": [
+        {
+          "kind": "built",
+          "title": "Built for Zurich x MAS GFH 2026"
+        }
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "href": "https://tryopal.asia"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "bazaar",
+      "title": "Bazaar",
+      "date": "Feb 2026",
+      "network": "BCH Chipnet",
+      "networkKind": "test",
+      "oneLiner": "Peer-to-peer, non-custodial NFT marketplace on Bitcoin Cash: minting, listings, auctions, atomic swaps, royalties and IPFS storage via Pinata. Mainnet launch not claimed.",
+      "role": "Developer",
+      "stack": [
+        "CashTokens",
+        "CashScript",
+        "IPFS",
+        "Pinata"
+      ],
+      "thumb": "/projects/bazaar.jpg",
+      "thumbAlt": "Screenshot of Bazaar",
+      "results": [
+        {
+          "kind": "built",
+          "title": "Built in the BCH-1 window"
+        }
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "href": "https://bazaar-three-gamma.vercel.app"
+        },
+        {
+          "label": "Repo",
+          "href": "https://github.com/RicheySon/Bazaar"
+        },
+        {
+          "label": "Demo",
+          "href": "https://www.youtube.com/watch?v=vMglusod5mo"
+        },
+        {
+          "label": "DoraHacks buidl",
+          "href": "https://dorahacks.io/build/38942"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "kobopot",
+      "title": "KoboPot",
+      "date": "Oct 2026",
+      "network": "Stellar Testnet",
+      "networkKind": "test",
+      "oneLiner": "Round-up savings. Record a purchase, choose a fixed amount or a round-up, and approve DUSD from a connected wallet. Purchases are simulated and DUSD has no real value.",
+      "role": "Developer",
+      "stack": [
+        "Stellar",
+        "DUSD",
+        "Wallet connect"
+      ],
+      "thumb": "/projects/kobopot.jpg",
+      "thumbAlt": "Screenshot of KoboPot",
+      "results": [
+        {
+          "kind": "built",
+          "title": "Stellar 14 build"
+        }
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "href": "https://kobo-pot.vercel.app"
+        },
+        {
+          "label": "Repo",
+          "href": "https://github.com/RicheySon/Kobo_Pot"
+        },
+        {
+          "label": "Launch post",
+          "href": "https://x.com/RoyaleAlaka/status/2111426368865231167"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "latinbridge",
+      "title": "LatinBridge",
+      "date": "Oct 2025",
+      "network": "Polkadot Paseo Testnet",
+      "networkKind": "test",
+      "oneLiner": "Remittance project with contracts deployed to Polkadot Paseo testnet. Credited as blockchain lead on DoraHacks.",
+      "role": "Blockchain lead · with Henry Sam Marfo",
+      "stack": [
+        "Polkadot",
+        "Paseo",
+        "Smart contracts"
+      ],
+      "thumb": "/projects/latinbridge.jpg",
+      "thumbAlt": "Screenshot of LatinBridge",
+      "results": [
+        {
+          "kind": "built",
+          "title": "LATIN HACK 2025 · submitted"
+        }
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "href": "https://latinbridge-remittance.vercel.app"
+        },
+        {
+          "label": "Repo",
+          "href": "https://github.com/henrysammarfo/latinbridge-remittance"
+        },
+        {
+          "label": "DoraHacks buidl",
+          "href": "https://dorahacks.io/build/34583"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "sencheq",
+      "title": "Sencheq",
+      "date": "2026",
+      "network": "Stellar Testnet",
+      "networkKind": "test",
+      "oneLiner": "Cheques you send by link. USDC on Stellar is held in a Soroban escrow and returns to the sender if nobody claims it. Early build; mobile-money cash-out is not live.",
+      "stack": [
+        "Stellar",
+        "Soroban",
+        "USDC",
+        "Next.js"
+      ],
+      "thumb": "/projects/sencheq.jpg",
+      "thumbAlt": "Screenshot of Sencheq",
+      "results": [
+        {
+          "kind": "built",
+          "title": "Stellar Buildathon Ghana · entry"
+        }
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "href": "https://sencheq.vercel.app"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "proof",
+      "title": "PROOF",
+      "date": "Sep 2026",
+      "network": "Base Sepolia Testnet",
+      "networkKind": "test",
+      "oneLiner": "A fail-closed spend gate for AI agents, built with AgentKit and using Base Sepolia USDC.",
+      "stack": [
+        "AI agents",
+        "AgentKit",
+        "USDC",
+        "Base Sepolia"
+      ],
+      "thumb": "/projects/proof.jpg",
+      "thumbAlt": "Screenshot of PROOF",
+      "results": [
+        {
+          "kind": "built",
+          "title": "Launched 27 Sep 2026",
+          "proofHref": "https://x.com/RoyaleAlaka/status/2104315081840353299",
+          "proofLabel": "@RoyaleAlaka"
+        }
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "href": "https://proof-smoky.vercel.app"
+        },
+        {
+          "label": "Repo",
+          "href": "https://github.com/RicheySon/proof"
+        },
+        {
+          "label": "Demo",
+          "href": "https://x.com/RoyaleAlaka/status/2104332694331314504"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "slug": "momo-history-passport",
+      "title": "MoMo history passport",
+      "date": "Aug 2026",
+      "role": "Team project with EthAppsGuild, betechconnected and Henry Sam Marfo",
+      "stack": [],
+      "results": [
+        {
+          "kind": "built",
+          "title": "Team project · 6 Aug 2026",
+          "proofHref": "https://x.com/RoyaleAlaka/status/2085475336578286058",
+          "proofLabel": "@RoyaleAlaka"
+        }
+      ],
+      "links": [],
+      "featured": true
+    }
+  ],
+  "results": [
+    {
+      "date": "Nov 2026",
+      "kind": "win",
+      "title": "SOLGO",
+      "result": "2nd in Ghana, Dev3pack Global Hackathon",
+      "summary": "Accelerator place in The Bridge.",
+      "proofHref": "https://x.com/dev3pack_GH/status/2127257515494723808",
+      "proofLabel": "@dev3pack_GH · 30 Nov 2026"
+    },
+    {
+      "date": "Oct 2026",
+      "kind": "built",
+      "title": "KoboPot",
+      "result": "Built during Stellar 14"
+    },
+    {
+      "date": "2026",
+      "kind": "built",
+      "title": "Sencheq",
+      "result": "Stellar Buildathon Ghana entry",
+      "summary": "No placement claimed."
+    },
+    {
+      "date": "2026",
+      "kind": "built",
+      "title": "OPAL",
+      "result": "Built for Zurich x MAS Global FinTech Hackcelerator 2026",
+      "summary": "Programme entry, not a placement."
+    },
+    {
+      "date": "Aug 2026",
+      "kind": "built",
+      "title": "MoMo history passport",
+      "result": "Team project",
+      "summary": "With EthAppsGuild, betechconnected and Henry Sam Marfo. No placement claimed.",
+      "proofHref": "https://x.com/RoyaleAlaka/status/2085475336578286058",
+      "proofLabel": "@RoyaleAlaka · 6 Aug 2026"
+    },
+    {
+      "date": "Feb 2026",
+      "kind": "built",
+      "title": "Bazaar",
+      "result": "Built in the BCH-1 Hackcelerator window"
+    },
+    {
+      "date": "Dec 2025",
+      "kind": "win",
+      "title": "AgentOS-Web3",
+      "result": "ChainGPT bounty, 3rd, $3,000 · Unibase Labs, 500 USDT",
+      "summary": "Quack AI Autumn Camp.",
+      "proofHref": "https://x.com/QuackAI_AI/status/2003473239708967178",
+      "proofLabel": "Quack AI · 23 Dec 2025"
+    },
+    {
+      "date": "Oct 2025",
+      "kind": "built",
+      "title": "LatinBridge",
+      "result": "Submitted to LATIN HACK 2025",
+      "summary": "Blockchain lead."
+    },
+    {
+      "date": "Sep 2025",
+      "kind": "built",
+      "title": "TapNGo Pay",
+      "result": "ETHAccra Hackathon 2025, team owner",
+      "summary": "NFC and QR payments concept for Ghana. 3 to 6 Sep 2025."
+    }
+  ],
+  "events": [
+    {
+      "org": "Zcash Ghana",
+      "role": "Host",
+      "title": "Privacy Meets Payments",
+      "when": "1 Oct 2026",
+      "day": "1",
+      "monthYear": "Oct 2026",
+      "where": "Google Accra",
+      "summary": "Hybrid meetup on AI, privacy, zero-knowledge proofs and privacy-preserving payments.",
+      "links": [
+        {
+          "label": "Luma",
+          "href": "https://luma.com/9kkifw30"
+        },
+        {
+          "label": "Recap",
+          "href": "https://x.com/RoyaleAlaka/status/2106389748054934003"
+        },
+        {
+          "label": "Forum report",
+          "href": "https://forum.zcashcommunity.com/t/zcash-ghana-october-2026-december-2026/57632"
+        }
+      ],
+      "upcoming": false,
+      "photos": [
+        {
+          "src": "/events/zcash-01-banner.webp",
+          "alt": "Hosts and attendees standing with a Zcash Ghana banner at Privacy Meets Payments, Google Accra, 1 October 2026."
+        },
+        {
+          "src": "/events/zcash-02-team.webp",
+          "alt": "A group standing in front of the Zcash Ghana banner at Privacy Meets Payments, Google Accra, 1 October 2026."
+        },
+        {
+          "src": "/events/zcash-03-google.webp",
+          "alt": "Four attendees seated in front of the Google Accra Community Centre neon sign at Privacy Meets Payments, 1 October 2026."
+        },
+        {
+          "src": "/events/zcash-04-hosts.webp",
+          "alt": "Two hosts seated in front of the Google Accra sign at Privacy Meets Payments, 1 October 2026."
+        }
+      ]
+    },
+    {
+      "org": "Binance",
+      "role": "Host",
+      "title": "Binance community meetup",
+      "when": "31 Oct 2026",
+      "day": "31",
+      "monthYear": "Oct 2026",
+      "where": "Accra Technical University",
+      "summary": "Community meetup on the ATU campus.",
+      "links": [],
+      "upcoming": false,
+      "photos": [
+        {
+          "src": "/events/binance-01-group.webp",
+          "alt": "Attendees seated in a classroom at the Binance community meetup, Accra Technical University, 31 October 2026."
+        },
+        {
+          "src": "/events/binance-02-workshop.webp",
+          "alt": "A speaker at the front of the room during the Binance community meetup, Accra Technical University, 31 October 2026."
+        },
+        {
+          "src": "/events/binance-03-academy.webp",
+          "alt": "A presenter in a Binance Academy t-shirt at the Binance community meetup, Accra Technical University, 31 October 2026."
+        },
+        {
+          "src": "/events/binance-04-smiles.webp",
+          "alt": "Attendees smiling at the Binance community meetup, Accra Technical University, 31 October 2026."
+        }
+      ]
+    },
+    {
+      "org": "Zcash Ghana",
+      "role": "Co-host",
+      "title": "Privacy Meets Payments · ATU",
+      "when": "12 Dec 2026",
+      "day": "12",
+      "monthYear": "Dec 2026",
+      "where": "Accra Technical University",
+      "summary": "Privacy Meets Payments returns to campus.",
+      "links": [
+        {
+          "label": "Luma",
+          "href": "https://luma.com/user/usr-hiXt6PSWFBA0wn2"
+        }
+      ],
+      "upcoming": true,
+      "photos": [
+        {
+          "src": "/events/zcash-01-banner.webp",
+          "alt": "Hosts and attendees standing with a Zcash Ghana banner at Privacy Meets Payments, Google Accra, 1 October 2026."
+        },
+        {
+          "src": "/events/zcash-02-team.webp",
+          "alt": "A group standing in front of the Zcash Ghana banner at Privacy Meets Payments, Google Accra, 1 October 2026."
+        },
+        {
+          "src": "/events/zcash-03-google.webp",
+          "alt": "Four attendees seated in front of the Google Accra Community Centre neon sign at Privacy Meets Payments, 1 October 2026."
+        },
+        {
+          "src": "/events/zcash-04-hosts.webp",
+          "alt": "Two hosts seated in front of the Google Accra sign at Privacy Meets Payments, 1 October 2026."
+        }
+      ]
+    },
+    {
+      "org": "Sui",
+      "role": "Sui DevRel",
+      "title": "Sui Move developer relations",
+      "when": "Since Jan 2025",
+      "day": "Jan",
+      "monthYear": "2025",
+      "where": "Accra · Sui handle: richeyson",
+      "summary": "Developer education, community engagement, hackathons and onboarding, including work with Sui Network Ghana.",
+      "links": [
+        {
+          "label": "Sui Network Ghana",
+          "href": "https://x.com/SuiNetworkGhana"
+        },
+        {
+          "label": "DevRel post",
+          "href": "https://x.com/RoyaleAlaka/status/1938930454104809934"
+        }
+      ],
+      "upcoming": false
+    }
+  ],
+  "socials": [
+    {
+      "label": "GitHub",
+      "handle": "RicheySon",
+      "href": "https://github.com/RicheySon"
+    },
+    {
+      "label": "X",
+      "handle": "@RoyaleAlaka",
+      "href": "https://x.com/RoyaleAlaka"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "godrich-armah",
+      "href": "https://www.linkedin.com/in/godrich-armah-159a192b9"
+    },
+    {
+      "label": "DoraHacks",
+      "handle": "@alaka",
+      "href": "https://dorahacks.io/builder/alaka"
+    },
+    {
+      "label": "Luma",
+      "handle": "Events",
+      "href": "https://luma.com/user/usr-hiXt6PSWFBA0wn2"
+    },
+    {
+      "label": "OPAL",
+      "handle": "tryopal.asia",
+      "href": "https://tryopal.asia"
+    }
+  ],
+  "headerSocials": [
+    {
+      "label": "GitHub",
+      "handle": "RicheySon",
+      "href": "https://github.com/RicheySon"
+    },
+    {
+      "label": "X",
+      "handle": "@RoyaleAlaka",
+      "href": "https://x.com/RoyaleAlaka"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "godrich-armah",
+      "href": "https://www.linkedin.com/in/godrich-armah-159a192b9"
+    },
+    {
+      "label": "DoraHacks",
+      "handle": "@alaka",
+      "href": "https://dorahacks.io/builder/alaka"
+    },
+    {
+      "label": "Luma",
+      "handle": "Events",
+      "href": "https://luma.com/user/usr-hiXt6PSWFBA0wn2"
+    }
+  ]
+}

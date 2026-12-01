@@ -15,13 +15,13 @@ export type Project = {
   slug: string;
   title: string;
   date: string;
-  network: string;
-  networkKind: "test" | "neutral";
-  oneLiner: string;
-  role: string;
+  network?: string;
+  networkKind?: "test" | "neutral";
+  oneLiner?: string;
+  role?: string;
   stack: string[];
-  thumb: string;
-  thumbAlt: string;
+  thumb?: string;
+  thumbAlt?: string;
   results: ProjectResult[];
   links: ProjectLink[];
   featured: boolean;
@@ -32,7 +32,7 @@ export type TimelineItem = {
   kind: "win" | "built";
   title: string;
   result: string;
-  summary: string;
+  summary?: string;
   proofLabel?: string;
   proofHref?: string;
 };
@@ -40,6 +40,11 @@ export type TimelineItem = {
 export type EventPhoto = {
   src: string;
   alt: string;
+};
+
+export type EventLink = {
+  label: string;
+  href: string;
 };
 
 export type EventItem = {
@@ -53,6 +58,7 @@ export type EventItem = {
   summary: string;
   href?: string;
   linkLabel?: string;
+  links?: EventLink[];
   upcoming?: boolean;
   photos?: EventPhoto[];
 };
