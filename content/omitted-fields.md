@@ -27,5 +27,4 @@ These markers were in content.json and were omitted from the production site rat
 - projects.momo-history-passport.image: null
 - results[1].detail (KoboPot): [confirm wording]
 - results[5].detail (Bazaar): [official cohort listing to confirm]
-- site.footer domain: omitted until a live Vercel URL is confirmed
 - hero.portrait: null; GM monogram used
